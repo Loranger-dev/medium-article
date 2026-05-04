@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+h1, h2 {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:bolder;
+  font-style: normal;
+}
+a {
+  text-decoration: none;
+  background: linear-gradient(rgb(233, 253, 240), rgb(233, 253, 240));
+}
+a:hover {
+  background: linear-gradient(rgb(4, 139, 51), rgb(233, 253, 240));
+}
+.lora {
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight:lighter;
+  font-style: normal;
+}
+body {
+  display: block;
+  margin: 0;
+}
+.banner {
+  background-image:url(images/jacqueline-hill-ArjYiOzP_Pw-unsplash.jpg);
+  background-size: cover;
+  color: white;
+  padding: 120px 0;
+}
+.container {
+    width: 700px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+@media(max-width: 1200px) {
+  .container {
+    width: 700px;
+  }
+}
+@media(max-width: 992px) {
+  .container {
+    width: 700px;
+  }
+}
+@media(max-width: 768px) {
+  .container {
+    width: 500px;
+  }
+}
+@media(max-width: 576px) {
+  .container {
+    width: 300px;
+  }
+}
